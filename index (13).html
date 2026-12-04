@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СПИЦА — велосервис и прайс-лист</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="nav">
+            <a href="#banner" class="logo">СПИЦА<span>.</span></a>
+            <ul>
+                <li><a href="#banner">Главная</a></li>
+                <li><a href="#about">О мастерской</a></li>
+                <li><a href="#catalog">Услуги</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner" id="banner">
+            <div class="banner-inner">
+                <h4>Велосервис</h4>
+                <h1>СПИЦА</h1>
+                <p>Чиним, настраиваем и обслуживаем велосипеды любых типов. Привозите свой велосипед и выбирайте нужную услугу из прайс-листа.</p>
+                <a href="#catalog" class="btn">Смотреть услуги</a>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="container about-grid">
+                <div>
+                    <h2>О мастерской</h2>
+                    <p>СПИЦА — небольшая мастерская для тех, кто ездит каждый день и для тех, кто выехал на велосипеде первый раз за сезон. Мы работаем с городскими, горными и шоссейными велосипедами.</p>
+                    <p class="note">Стоимость зависит от состояния велосипеда и цены запчастей. Точную сумму мастер называет после осмотра.</p>
+                </div>
+                <div class="about-icon"><svg viewBox="0 0 120 80" aria-hidden="true"><circle cx="24" cy="54" r="18"/><circle cx="96" cy="54" r="18"/><path d="M24 54l20-30h34l18 30M44 24l16 30h-36M60 54l18-30"/><path d="M40 16h12M74 14h12l-8 10" stroke="#ff6a1a"/><circle cx="60" cy="54" r="3"/></svg></div>
+            </div>
+        </section>
+
+        <section class="catalog" id="catalog">
+            <div class="container">
+                <h2>Услуги и цены</h2>
+                <div class="cards">
+                    <article class="card">
+                        <div class="icon"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="12"/><path d="M30 30l11 11" stroke="#ff6a1a"/><path d="M16 21a5 5 0 0 1 5-5"/></svg></div>
+                        <h3>Диагностика</h3>
+                        <p>Осмотр рамы, тормозов, трансмиссии и колёс. Скажем, что нужно чинить сейчас, а что подождёт.</p>
+                        <div class="card-bottom"><span class="price">300 ₽</span><a href="#contacts" class="btn">Записаться</a></div>
+                    </article>
+                    <article class="card">
+                        <div class="icon"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><circle cx="24" cy="24" r="9" stroke="#ff6a1a"/><path d="M24 4v3"/></svg></div>
+                        <h3>Замена камеры</h3>
+                        <p>Снимем колесо, найдём прокол или поставим новую камеру, накачаем до нужного давления.</p>
+                        <div class="card-bottom"><span class="price">350 ₽</span><a href="#contacts" class="btn">Записаться</a></div>
+                    </article>
+                    <article class="card">
+                        <div class="icon"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="4"/><circle cx="24" cy="14" r="1.5"/><circle cx="24" cy="34" r="1.5"/><circle cx="14" cy="24" r="1.5"/><circle cx="34" cy="24" r="1.5"/><path d="M33 8a19 19 0 0 1 7 7" stroke="#ff6a1a"/></svg></div>
+                        <h3>Настройка тормозов</h3>
+                        <p>Регулировка колодок и тросов, прокачка гидравлики. Тормоза снова работают чётко.</p>
+                        <div class="card-bottom"><span class="price">500 ₽</span><a href="#contacts" class="btn">Записаться</a></div>
+                    </article>
+                    <article class="card">
+                        <div class="icon"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="14" stroke-width="6" stroke-dasharray="4 3.35"/><circle cx="24" cy="24" r="8"/><circle cx="24" cy="24" r="3" stroke="#ff6a1a"/></svg></div>
+                        <h3>Настройка скоростей</h3>
+                        <p>Регулировка переключателей, смазка и проверка цепи. Передачи переключаются без скрежета.</p>
+                        <div class="card-bottom"><span class="price">600 ₽</span><a href="#contacts" class="btn">Записаться</a></div>
+                    </article>
+                    <article class="card">
+                        <div class="icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="17" width="26" height="14" rx="7"/><rect x="18" y="17" width="26" height="14" rx="7" stroke="#ff6a1a"/></svg></div>
+                        <h3>Замена цепи</h3>
+                        <p>Подберём цепь под вашу трансмиссию, заменим и проверим работу на всех передачах.</p>
+                        <div class="card-bottom"><span class="price">450 ₽</span><a href="#contacts" class="btn">Записаться</a></div>
+                    </article>
+                    <article class="card">
+                        <div class="icon"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><circle cx="24" cy="24" r="3"/><path d="M24 7v14M24 27v14M7 24h14M27 24h14M12 12l9 9M27 27l9 9M36 12l-9 9M21 27l-9 9" stroke-width="1.5"/><path d="M24 7v14" stroke="#ff6a1a"/></svg></div>
+                        <h3>Выравнивание колеса</h3>
+                        <p>Устраняем «восьмёрку»: подтягиваем спицы, чтобы колесо вращалось ровно.</p>
+                        <div class="card-bottom"><span class="price">700 ₽</span><a href="#contacts" class="btn">Записаться</a></div>
+                    </article>
+                    <article class="card">
+                        <div class="icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5C24 5 11 20 11 29a13 13 0 0 0 26 0C37 20 24 5 24 5z"/><path d="M18 30a6 6 0 0 0 6 6" stroke="#ff6a1a"/></svg></div>
+                        <h3>Мойка и смазка</h3>
+                        <p>Моем раму и трансмиссию, обезжириваем и смазываем движущиеся детали.</p>
+                        <div class="card-bottom"><span class="price">800 ₽</span><a href="#contacts" class="btn">Записаться</a></div>
+                    </article>
+                    <article class="card">
+                        <div class="icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="4"/><path d="M7 19h34M16 6v8M32 6v8"/><path d="M16 29l6 6 11-11" stroke="#ff6a1a"/></svg></div>
+                        <h3>Сезонное ТО</h3>
+                        <p>Полная проверка и обслуживание перед сезоном: тормоза, скорости, колёса, смазка.</p>
+                        <div class="card-bottom"><span class="price">1500 ₽</span><a href="#contacts" class="btn">Записаться</a></div>
+                    </article>
+                    <article class="card">
+                        <div class="icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7a10 10 0 0 1 10 10v8l4 6H10l4-6v-8A10 10 0 0 1 24 7z"/><path d="M19 37a5 5 0 0 0 10 0" stroke="#ff6a1a"/></svg></div>
+                        <h3>Установка аксессуаров</h3>
+                        <p>Поставим багажник, крылья, фонари, звонок или корзину. Запчасти можно купить у нас.</p>
+                        <div class="card-bottom"><span class="price">250 ₽</span><a href="#contacts" class="btn">Записаться</a></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contacts" id="contacts">
+            <div class="container">
+                <h2>Контакты</h2>
+                <p><strong>Адрес:</strong> г. Ваш город, ул. Примерная, 1</p>
+                <p><strong>Часы работы:</strong> пн–сб с 10:00 до 20:00, вс — выходной</p>
+                <p><strong>Телефон:</strong> +7 (000) 000-00-00</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>© 2026 СПИЦА — велосервис. Учебный проект.</footer>
+</body>
+</html>
